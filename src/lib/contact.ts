@@ -5,6 +5,6 @@ export function whatsappLink(message: string) {
 }
 
 export function bookingWhatsAppLink(program?: string) {
-  const choice = program === "group" ? "جروب لحد ٦ أطفال" : program === "private" ? "برايفت" : "تجربة وتحديد مستوى";
+  const choice = program === "group" ? "جروب لحد ٥ طلاب" : program === "private" ? "برايفت" : "تجربة وتحديد مستوى";
   return whatsappLink(`أهلًا Native Kid Academy، عايز أعرف تفاصيل ${choice} لطفلي والمواعيد المتاحة.`);
 }

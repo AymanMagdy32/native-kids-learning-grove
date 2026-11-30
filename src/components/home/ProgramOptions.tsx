@@ -4,14 +4,14 @@ import { Button } from "@/components/ui/button";
 
 export const PROGRAMS = [
   {
-    id: "group", title: "جروب", english: "Group", price: "١٢٠٠", before: "١٥٠٠", saving: "٣٠٠", icon: Users,
+    id: "group", title: "جروب", english: "Group", price: "٨٥٠", before: "١٥٠٠", saving: "٦٥٠", icon: Users,
     tagline: "صحاب يتعلّموا ويشاركوا سوا",
     description: "مساحة لطفلك يتكلّم، يسمع غيره، ويستخدم الإنجليزي في تفاعل حقيقي.",
-    benefits: ["جروب صغير لحد ٦ أطفال", "البداية حسب مستوى طفلك", "قصص وألعاب وأنشطة فيها مشاركة", "متابعة تقدّم طفلك مع ولي الأمر"],
+    benefits: ["جروب صغير لحد ٥ طلاب", "البداية حسب مستوى طفلك", "قصص وألعاب وأنشطة فيها مشاركة", "متابعة تقدّم طفلك مع ولي الأمر"],
     cta: "اختار الجروب لطفلك",
   },
   {
-    id: "private", title: "برايفت", english: "Private", price: "٢٠٠٠", before: "٢٥٠٠", saving: "٥٠٠", icon: UserRound,
+    id: "private", title: "برايفت", english: "Private", price: "١٨٠٠", before: "٢٥٠٠", saving: "٧٠٠", icon: UserRound,
     tagline: "اهتمام فردي… على قد احتياجه",
     description: "طفلك والمعلم، مع مساحة أكبر للأسئلة والممارسة والتركيز على اللي محتاج يطوّره.",
     benefits: ["حصة فردية: طفل واحد مع المعلم", "التعلّم حسب مستوى طفلك واحتياجاته", "وتيرة تناسب استيعابه وتقدّمه", "متابعة تقدّم طفلك مع ولي الأمر"],
