@@ -4,14 +4,14 @@ import { Button } from "@/components/ui/button";
 
 export const PROGRAMS = [
   {
-    id: "group", title: "جروب", english: "Group", price: "٨٥٠", before: "١٥٠٠", saving: "٦٥٠", icon: Users,
+    id: "group", title: "جروب", english: "Group", price: "٨٥٠", before: "١٥٠٠", icon: Users,
     tagline: "صحاب يتعلّموا ويشاركوا سوا",
     description: "مساحة لطفلك يتكلّم، يسمع غيره، ويستخدم الإنجليزي في تفاعل حقيقي.",
     benefits: ["جروب صغير لحد ٥ طلاب", "البداية حسب مستوى طفلك", "قصص وألعاب وأنشطة فيها مشاركة", "متابعة تقدّم طفلك مع ولي الأمر"],
     cta: "اختار الجروب لطفلك",
   },
   {
-    id: "private", title: "برايفت", english: "Private", price: "١٨٠٠", before: "٢٥٠٠", saving: "٧٠٠", icon: UserRound,
+    id: "private", title: "برايفت", english: "Private", price: "١٨٠٠", before: "٢٥٠٠", icon: UserRound,
     tagline: "اهتمام فردي… على قد احتياجه",
     description: "طفلك والمعلم، مع مساحة أكبر للأسئلة والممارسة والتركيز على اللي محتاج يطوّره.",
     benefits: ["حصة فردية: طفل واحد مع المعلم", "التعلّم حسب مستوى طفلك واحتياجاته", "وتيرة تناسب استيعابه وتقدّمه", "متابعة تقدّم طفلك مع ولي الأمر"],
@@ -24,8 +24,8 @@ export function ProgramOptions() {
     <div className="container-page">
       <div className="program-heading"><p className="premium-eyebrow">اختار شكل التعلّم المناسب لطفلك</p><h2 id="programs-title" className="mt-3">جروب يشارك فيه،<br />أو برايفت يركّز عليه.</h2><p className="mt-4 text-sm leading-8 text-muted-foreground">نفس الهدف: طفلك يفهم ويتكلّم بثقة. اختار البداية، وإحنا نساعدك تحدّد الأنسب لمستواه.</p></div>
       <div className="program-grid">
-        {PROGRAMS.map(({ id, title, english, price, before, saving, icon: Icon, tagline, description, benefits, cta }) => <article key={id} className={`program-card program-${id}`} aria-labelledby={`program-${id}-title`}>
-          <div className="program-card-top"><span className="program-icon"><Icon aria-hidden="true" /></span><div className="program-offer-badges" aria-label="التوفير وخصومات اشتراك الأطفال"><span className="program-saving">وفّر {saving} جنيه</span><span className="program-family-discount">طفلين: خصم ١٠٪</span><span className="program-family-discount program-family-three">٣ أطفال: خصم ١٥٪</span></div></div>
+        {PROGRAMS.map(({ id, title, english, price, before, icon: Icon, tagline, description, benefits, cta }) => <article key={id} className={`program-card program-${id}`} aria-labelledby={`program-${id}-title`}>
+          <div className="program-card-top"><span className="program-icon"><Icon aria-hidden="true" /></span></div>
           <div className="mt-5 flex items-center gap-3"><h3 id={`program-${id}-title`}>{title}</h3><span className="program-english" lang="en" dir="ltr">{english}</span></div>
           <p className="program-tagline">{tagline}</p><p className="mt-2 text-sm leading-7 text-muted-foreground">{description}</p>
           <div className="program-price"><span className="sr-only">السعر الحالي</span><strong>{price}</strong><span>جنيه</span><span className="program-before">بدل <del>{before}</del></span></div>
